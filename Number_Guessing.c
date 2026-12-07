@@ -6,7 +6,7 @@ int main(){
 	//Initialize random number generator
 	srand(time(0));
 	
-	//Generate random number between 1 to 100
+	//Generate random number between 1-100
 	int randomNumber = (rand() % 100) + 1;
 	int no_of_guesses =0;
 	int guesses;
